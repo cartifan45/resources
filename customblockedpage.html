@@ -1,0 +1,260 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+      
+    <title>Blocked Page</title>
+    <!-- target="_blank" /> -->
+    <base href="https://org10033.deviceconsole.securly.com/" 
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="/classroom/assets/css/grid.css" />
+    <link rel="stylesheet" href="/classroom/assets/css/metropolis-font.css" />
+
+
+    <style type="text/css">
+      .blocked-page select:focus,
+      .blocked-page a:focus,
+      .blocked-page button:focus,
+      .blocked-page textarea:focus,
+      .blocked-page input:focus {
+        outline: 2px solid #0073e6;
+        outline-offset: -2px;
+      }
+      body:not(.user-is-tabbing) a:focus,
+      body:not(.user-is-tabbing) button:focus,
+      body:not(.user-is-tabbing) input:focus,
+      body:not(.user-is-tabbing) select:focus,
+      body:not(.user-is-tabbing) textarea:focus {
+        outline: none !important;
+      }
+      body {
+        visibility: visible;
+        background: #f7fafc;
+        position: relative;
+        font-size: 16px;
+        color: #555;
+        overflow-x: hidden;
+        text-underline-offset: 3px;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        font-family: 'metropolis-regular', sans-serif;
+      }
+      h1 {
+        font-size: 32px;
+        line-height: 1.5;
+        font-family: 'metropolis-semibold', sans-serif;
+        color: #171b1f;
+      }
+
+
+      h2 {
+        font: 400 18px/1.78 'metropolis-regular', sans-serif;
+        color: #3d4852;
+        margin-top: 6px;
+      }
+      ::-webkit-selection {
+        background-color: highlight;
+        color: highlighttext;
+      }
+      ::-moz-selection {
+        background-color: highlight;
+        color: highlighttext;
+      }
+      ::selection {
+        background-color: highlight;
+        color: highlighttext;
+      }
+      .shadow-container {
+        position: relative;
+        word-break: break-word;
+        padding: 20px 20px 94px;
+        border-radius: 8px;
+        box-shadow: 0 2px 2px 0 rgba(157, 171, 186, 0.05),
+          0 4px 4px 0 rgba(190, 203, 218, 0.05),
+          0 8px 8px 0 rgba(157, 171, 186, 0.05),
+          0 16px 16px 0 rgba(157, 171, 186, 0.05),
+          0 32px 32px 0 rgba(157, 171, 186, 0.05);
+        background-color: #fff;
+        min-height: 80%;
+      }
+      .shadow-container .heading {
+        padding-top: 8px;
+        margin-top: 8px;
+        text-align: center;
+      }
+      .padding-wrapper {
+        padding: 54px 0;
+      }
+
+
+      .schlblockMessage {
+        text-align: center;
+        padding-top: 14px;
+        padding-bottom: 64px;
+        font: 400 18px/1.78 'metropolis-regular', sans-serif;
+        color: #3d4852;
+      }
+
+
+      .top-logo {
+        width: 100px;
+        height: 70px;
+        left: 24px;
+        position: absolute;
+      }
+      .top-logo img {
+        width: 100px;
+        height: 70px;
+        object-fit: contain;
+      }
+      a:not([href]):not([tabindex]) {
+        color: #0073e6;
+        cursor: pointer;
+        text-decoration: none;
+      }
+
+
+      .blocked-page a[href]:not([type='button']),
+      .blocked-page a[href]:hover:not([type='button']),
+      .blocked-page a[href]:focus:not([type='button']),
+      .blocked-page a[href]:active:not([type='button']) {
+        text-decoration: underline;
+        color: #0073e6;
+      }
+      .smallBody {
+        margin: 0 0 4px;
+        font: 400 14px/1.5 'metropolis-regular', sans-serif;
+        line-height: 1.43;
+        color: #171b1f;
+      }
+      .regularBody {
+        font: 400 16px/1.5 'metropolis-regular', sans-serif;
+        color: #637484;
+        margin-top: 6px;
+      }
+      .rhs-container {
+        display: flex;
+        flex-direction: column;
+        -ms-flex-direction: column;
+      }
+      /*DETAILS STYLE*/
+
+
+      .details-heading {
+        color: #171b1f;
+        margin-bottom: 8px;
+        font: 400 18px/1.78 'metropolis-medium', sans-serif;
+      }
+
+
+      .lhs-img-container {
+        margin: 0 auto;
+        max-width: 512px;
+      }
+      .lhs-img-container img {
+        max-width: 100%;
+      }
+
+
+      a[href].btn,
+      a[href].btn:focus,
+      a[href].btn:hover,
+      a[href].btn:active {
+        text-decoration: none;
+      }
+
+
+      .content span:nth-child(2) {
+        font-weight: 500;
+        font-family: 'metropolis-medium', sans-serif;
+      }
+
+
+      /* Media Queries */
+
+
+      @media screen and (max-width: 998px) {
+        .top-logo {
+          position: relative;
+        }
+      }
+      @media screen and (max-width: 767px) {
+        .rhs-container {
+          padding: 32px 24px 0;
+        }
+        .lhs-img-container {
+          max-width: 360px;
+        }
+        .schlblockMessage {
+          padding-bottom: 24px;
+        }
+        .shadow-container {
+          margin: 0;
+        }
+        .padding-wrapper {
+          padding: 0;
+        }
+      }
+    </style>
+
+
+    <!-- Favicons -->
+    <link
+      rel="apple-touch-icon"
+      href="/classroom/assets/favicons/favicon-180x180.png"
+      sizes="180x180"
+    />
+    <link
+      rel="icon"
+      href="/classroom/assets/favicons/favicon-32x32.png"
+      sizes="32x32"
+      type="image/png"
+    />
+    <link
+      rel="icon"
+      href="/classroom/assets/favicons/favicon-16x16.png"
+      sizes="16x16"
+      type="image/png"
+    />
+    <link rel="icon" href="/classroom/assets/favicons/favicon-16x16.ico" />
+  </head>
+  <body>
+    <div class="blocked-page">
+      <div class="padding-wrapper">
+        <div class="newGrid_container shadow-container">
+          <div class="rows">
+            <div class="columns-12">
+              <div class="top-logo">
+                <img src="/classroom/assets/securly.svg" alt="Securly Logo" />
+              </div>
+              <h1 class="heading">
+                Looks like this page isn't allowed
+              </h1>
+              <div class="schlblockMessage">
+                This page has been blocked by Classroom.
+              </div>
+            </div>
+          </div>
+
+
+          <div class="rows">
+            <div class="columns-7 text-center">
+              <div class="lhs-img-container">
+                <img src="/classroom/assets/blockedpage-pepita.gif" alt="" />
+              </div>
+            </div>
+            <div class="columns-5">
+              <section class="rhs-container">
+                <div class="block-details">
+                  <h2 class="details-heading">Blocking details</h2>
+                    <div class="content regularBody">
+                      <span>Blocking plan: </span><span>Unnamed</span>
+                    </div>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
